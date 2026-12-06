@@ -4,7 +4,7 @@ UniFlow is an open-source study planner. Students can add assignments, classes, 
 
 ## Live demo
 
-**[Open UniFlow on Render]()**
+**[Open UniFlow on Render](https://uniflow-xdzz.onrender.com)**
 
 We deployed UniFlow on Render so you can try the project directly in your browser. You can explore the app without downloading the source files, installing Python, or starting a local server. The first visit may take a moment if the service has been idle.
 
