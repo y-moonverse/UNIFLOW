@@ -78,7 +78,16 @@ The public demo shares temporary example data with its visitors. Use fictional e
 This release builds on the existing MIT-licensed UniFlow codebase. We added manual entry, local storage, study scheduling, and a hosted demo. The original copyright notice is in [LICENSE](LICENSE). Streamlit supplies the web interface, NumPy supplies random sampling, pandas supplies data tables, Altair supplies charts, SQLite supplies local storage, and pytest runs the tests.
 
 ## Video references
-
+- **Studyo**, [studyo.co](https://studyo.co/en/students): source of the general idea (turning
+  deadlines into a realistic plan). No code or assets were used.
+- **NumPy documentation**, [`numpy.random.Generator.triangular`](https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.triangular.html)
+- [Streamlit](https://streamlit.io), [pandas](https://pandas.pydata.org), [Altair](https://altair-viz.github.io) and [pytest](https://pytest.org) (open-source libraries used as dependencies)
+- **Three-point estimation (PERT-style) and Monte Carlo simulation** are standard
+  project-management and statistics techniques.
+- **Choi, S., *Programming Meets Mathematics: Probability* and *Python: Standard Library*
+  (lecture slides), Dept. of Computer Science and Engineering, SEOULTECH**,
+  https://github.com/mint-lab/prog_meets_math: background on random variables,
+  probability distributions (CDF), random sampling and the central limit theorem.
 - **Streamlit Crash Course: From Zero to Data App** explains how to build an interactive Python web app. [Streamlit on YouTube](https://www.youtube.com/watch?v=d7fnzDQ5qM8)
 - **What is a Monte Carlo Simulation?** explains how repeated simulations can help estimate project risk. [Online PM Courses on YouTube](https://www.youtube.com/watch?v=PMISi2ZyuR8)
 
